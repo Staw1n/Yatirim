@@ -1,0 +1,45 @@
+2026-07-09 01:33:21,928 | ERROR | Beklenmeyen hata
+Traceback (most recent call last):
+  File "/Users/tunahan/Desktop/YatirimBotu/main.py", line 214, in main
+    save_price(
+    ~~~~~~~~~~^
+        symbol=v["kod"],
+        ^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        signal=v["alim_bolgesinde"]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/tunahan/Desktop/YatirimBotu/core/database.py", line 39, in save_price
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        INSERT INTO prices
+        ^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        int(signal)
+        ^^^^^^^^^^^
+    ))
+    ^^
+sqlite3.IntegrityError: NOT NULL constraint failed: prices.price
+2026-07-09 01:33:22,268 | ERROR | Telegram mesajı gönderilemedi: 404 Client Error: Not Found for url: https://api.telegram.org/botAAHPeAVvVtVXfSgsyFwoQJPodESUbiv9_8s/sendMessage
+2026-07-09 14:14:26,525 | ERROR | Telegram mesajı gönderilemedi: 404 Client Error: Not Found for url: https://api.telegram.org/bot8847352965:TELEGRAM_BOT_TOKEN=8847352965:AAHPeAVvVtVXfSgsyFwoQJPodESUbiv9_8s/sendMessage
+2026-07-09 14:15:58,780 | ERROR | Telegram mesajı gönderilemedi: 404 Client Error: Not Found for url: https://api.telegram.org/bot8847352965:TELEGRAM_BOT_TOKEN=8847352965:AAHPeAVvVtVXfSgsyFwoQJPodESUbiv9_8s/sendMessage
+2026-07-09 14:17:04,264 | ERROR | Telegram mesajı gönderilemedi: 404 Client Error: Not Found for url: https://api.telegram.org/bot8847352965:TELEGRAM_BOT_TOKEN=8847352965:AAHPeAVvVtVXfSgsyFwoQJPodESUbiv9_8s/sendMessage
+2026-07-09 15:25:00,846 | ERROR | Beklenmeyen hata
+Traceback (most recent call last):
+  File "/Users/tunahan/Desktop/YatirimBotu/main.py", line 261, in main
+    ok = send_message(rapor)
+         ^^^^^^^^^^^^
+NameError: name 'send_message' is not defined
+2026-07-09 18:57:45,125 | INFO | Bot başlatıldı.
+2026-07-09 18:57:47,553 | INFO | Telegram mesajı gönderildi.
+2026-07-09 18:57:47,555 | INFO | Bot başarıyla tamamlandı.
+2026-07-09 18:58:45,905 | INFO | Bot başlatıldı.
+2026-07-09 18:58:47,787 | INFO | Telegram mesajı gönderildi.
+2026-07-09 18:58:47,798 | INFO | Bot başarıyla tamamlandı.
+2026-07-09 18:59:04,846 | INFO | Bot başlatıldı.
+2026-07-09 18:59:06,848 | INFO | Telegram mesajı gönderildi.
+2026-07-09 18:59:06,851 | INFO | Bot başarıyla tamamlandı.
+2026-07-09 19:00:19,474 | INFO | Bot başlatıldı.
+2026-07-09 19:00:21,765 | INFO | Telegram mesajı gönderildi.
+2026-07-09 19:00:21,777 | INFO | Bot başarıyla tamamlandı.

@@ -1,0 +1,25 @@
+{
+  "reference_days": 30,
+  "request_timeout": 10,
+  "telegram": {
+    "parse_mode": "Markdown"
+  },
+  "funds": {
+    "TTE": {
+      "type": "YAT",
+      "discount": 0.05
+    },
+    "PPZ": {
+      "type": "YAT",
+      "discount": 0.05
+    }
+  },
+  "stocks": {
+    "ISMEN": {
+      "discount": 0.08
+    },
+    "RYGYO": {
+      "discount": 0.08
+    }
+  }
+}

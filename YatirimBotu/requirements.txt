@@ -1,0 +1,8 @@
+requests
+pandas
+pytefas
+yfinance
+python-dotenv
+matplotlib
+numpy
+ta
